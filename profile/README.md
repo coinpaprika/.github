@@ -1,6 +1,6 @@
 # CoinPaprika and DexPaprika
 
-We run two crypto data APIs. CoinPaprika covers market data for 12,000+ coins and the exchanges they trade on. DexPaprika covers pools, tokens and trades on decentralized exchanges across 35 chains.
+We run two crypto data APIs. CoinPaprika covers market data for 12,000+ coins and the exchanges they trade on. DexPaprika covers over 48M pools, tokens and trades on decentralized exchanges across 35 chains.
 
 You can try DexPaprika without a key:
 
@@ -21,6 +21,6 @@ curl "https://api.dexpaprika.com/networks/ethereum/pools/search?limit=3"
 
 ## Docs and plans
 
-- DexPaprika: [docs](https://docs.dexpaprika.com), [console](https://console.dexpaprika.com), [pricing](https://dexpaprika.com/api/pricing)
+- DexPaprika: [docs](https://docs.dexpaprika.com), [pricing](https://dexpaprika.com/api/pricing)
 - CoinPaprika: [docs](https://docs.coinpaprika.com), [pricing](https://coinpaprika.com/api/pricing)
 - [Discord](https://discord.gg/DhJge5TUGM) for questions

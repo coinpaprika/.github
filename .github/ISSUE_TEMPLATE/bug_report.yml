@@ -1,0 +1,26 @@
+name: Bug report
+description: Something returns an error, wrong data or no data
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Package or CLI version, and your language or client version
+      placeholder: dexpaprika-sdk 0.14.6, Python 3.13
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      description: The smallest command, code or request URL that shows the problem. Remove your API key first.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: Paste the full error or response
+    validations:
+      required: true
